@@ -1,0 +1,53 @@
+\documentclass[11pt]{jsarticle}
+
+\title{宮澤研究室 第３週}
+\author{2023TS023：可児桜将}
+\date{2025年10月12日}
+
+\begin{document}
+
+\maketitle
+
+\section{グループワーク}
+今回グループワークで作るものの説明をする。
+\subsection{テーマ}
+私達のグループはLINEのようなチャットアプリを作ろうと思う。
+
+\subsection{機能要件}
+\begin{itemize}
+\item オンライン状態の表示
+\item 既読の表示
+\item 送信時間の表示
+\item 通知
+\item リアクション
+\end{itemize}
+
+\subsection{非機能要件}
+\begin{itemize}
+\item メッセージ送信から表示まで１秒以内
+\item サーバーが常に動作している
+\item サーバーへの入室にパスワードを要求
+\end{itemize}
+    
+\section{kubernetes}
+kubernetesとはdockerのようなコンテナが増えたときの管理が大変になったときに便利なもので、どのサーバーで動かすか、コンテナが落ちたときに自動で復旧してほしいなどの問題を自動でやってくれるものがkubernetesである。
+\subsection{kubernetesができること}
+\begin{table}[ht] 
+  \centering 
+  \caption{kubernetesがやること} 
+  \begin{tabular}{l|l}\hline\hline 
+    \multicolumn{1}{c|}{機能} & 
+    \multicolumn{1}{c}{説明} \\\hline 
+    \texttt{デプロイ} & コンテナを複数のサーバーに自動で配置 \\ 
+    \texttt{スケーリング}   & 負荷に応じてコンテナを増減 \\ 
+    \texttt{自己修復} & 落ちたコンテナを自動再起動 \\ 
+    \texttt{ロードバランシング} & 複数のコンテナに均等にアクセスを分散 \\ 
+    \texttt{設定管理}   & 設定ファイル（環境変数など）を集中管理 \\
+    \texttt{ローリングアップデート}   & サービスを止めずに新バージョンを反映 \\\hline 
+  \end{tabular} 
+  \label{tab:pthread} 
+\end{table}
+
+
+
+\end{document}
